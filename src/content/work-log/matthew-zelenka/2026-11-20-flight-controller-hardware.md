@@ -36,7 +36,7 @@ contributions:
     I contributed to the side-by-side comparison of the three boards, highlighting differences in modularity, installation footprint, sensor redundancy and fixed-wing integration. The results showed that while the Matek board is compact and the Cube Orange+ is highly expandable, the Pixhawk 6C offers the most balanced combination of redundancy, connectivity and development practicality for the current phase of the project.
 draft: false
 ---
-
+**Flight-control software:** ArduPilot (ArduPlane)
 **Purpose:** Evaluation and selection of flight controller hardware
 
 ## 1. Introduction
