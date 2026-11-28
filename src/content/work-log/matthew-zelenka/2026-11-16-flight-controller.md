@@ -59,8 +59,6 @@ contributions:
 draft: false
 ---
 
-**Project:** Autonomous Glider Development  
-**Aircraft:** Unmanned Experimental Fixed-Wing Glider  
 **Purpose:** Evaluation and selection of flight-control software
 
 ## 1. Project Overview
