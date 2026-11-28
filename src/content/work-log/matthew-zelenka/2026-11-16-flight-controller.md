@@ -314,17 +314,17 @@ The platforms were then scored from 1 to 5:
 
 The weighted score for each criterion was calculated using:
 
-$$S_i = W_i \times R_i$$
+<p>S<sub>i</sub> = W<sub>i</sub> × R<sub>i</sub></p>
 
 Where:
 
-- \(S_i\) is the weighted score.
-- \(W_i\) is the criterion weighting expressed as a decimal.
-- \(R_i\) is the rating assigned to the software.
+- <strong>S<sub>i</sub></strong> is the weighted score.
+- <strong>W<sub>i</sub></strong> is the criterion weighting expressed as a decimal.
+- <strong>R<sub>i</sub></strong> is the rating assigned to the software.
 
 The final score was calculated by summing the weighted scores:
 
-$$S_{\text{total}} = \sum_{i=1}^{n} W_i R_i$$
+<p>S<sub>total</sub> = ∑<sub>i=1</sub><sup>n</sup> W<sub>i</sub>R<sub>i</sub></p>
 
 The maximum possible score is 5.
 
