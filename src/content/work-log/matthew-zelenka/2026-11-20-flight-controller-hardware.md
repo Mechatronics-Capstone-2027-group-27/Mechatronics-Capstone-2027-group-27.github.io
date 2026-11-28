@@ -196,17 +196,17 @@ Each criterion was assigned a weighting based on its relative importance to the 
 
 The weighted score for each criterion was calculated using:
 
-$$S_i = W_i \times R_i$$
+<p>S<sub>i</sub> = W<sub>i</sub> × R<sub>i</sub></p>
 
 Where:
 
-- \(S_i\) is the weighted score  
-- \(W_i\) is the criterion weighting expressed as a decimal  
-- \(R_i\) is the rating assigned to the board  
+- <strong>S<sub>i</sub></strong> is the weighted score.
+- <strong>W<sub>i</sub></strong> is the criterion weighting expressed as a decimal.
+- <strong>R<sub>i</sub></strong> is the rating assigned to the software.
 
-The final score was obtained by summing the weighted scores:
+The final score was calculated by summing the weighted scores:
 
-$$S_{\text{total}} = \sum_{i=1}^{n} W_i R_i$$
+<p>S<sub>total</sub> = ∑ (W<sub>i</sub> × R<sub>i</sub>)</p>
 
 The maximum possible score is 5.
 
