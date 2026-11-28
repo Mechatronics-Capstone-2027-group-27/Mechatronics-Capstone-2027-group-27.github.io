@@ -324,7 +324,7 @@ Where:
 
 The final score was calculated by summing the weighted scores:
 
-<p>S<sub>total</sub> = ∑<sub>i=1</sub><sup>n</sup> W<sub>i</sub>R<sub>i</sub></p>
+<p>S<sub>total</sub> = ∑ (W<sub>i</sub> × R<sub>i</sub>)</p>
 
 The maximum possible score is 5.
 
