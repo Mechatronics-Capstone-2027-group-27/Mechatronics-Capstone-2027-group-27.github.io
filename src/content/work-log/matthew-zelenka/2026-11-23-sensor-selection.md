@@ -29,8 +29,6 @@ contributions:
 draft: false
 ---
 
-# Avionics Sensor Selection for Pixhawk 6C
-
 **Flight controller:** [Holybro Pixhawk 6C](https://holybro.com/products/pixhawk-6c)  
 **Flight-control software:** ArduPilot (ArduPlane)
 **Purpose:** Evaluation and selection of avionic sensors and power conversion modules
