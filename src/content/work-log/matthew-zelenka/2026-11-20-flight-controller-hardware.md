@@ -27,7 +27,7 @@ contributions:
 
     I investigated the Matek H743-Wing V3 and the CubePilot Cube Orange+ as alternative flight-controller options for the glider.
 
-    For the Matek H743-Wing V3 I examined its fixed-wing-oriented layout, integrated power-management features, servo output arrangement, compact form factor and ArduPilot support. The board is attractive for weight-conscious installations but offers more limited IMU redundancy than the other two candidates.
+    For the Matek H743-Wing V3 I examined its fixed-wing-oriented layout, integrated power-management features, servo output arrangement, compact form factor and ArduPilot support. The board is attractive for weight-conscious installations and provides dual IMU redundancy. However, the Pixhawk 6C offers additional sensor management features, including integrated vibration isolation and IMU temperature control.
 
     For the Cube Orange+ I researched its modular carrier-board architecture, multi-IMU sensing, peripheral expandability and suitability for more complex experimental avionics. While powerful, the additional cost and integration complexity make it less ideal for the initial low-altitude prototype.
 
@@ -229,7 +229,6 @@ The maximum possible score is 5.
 Compatibility with both ArduPilot and PX4 received the highest weighting so that the hardware choice does not constrain future software decisions. Sensor redundancy and fixed-wing suitability were also given high weight because of the experimental nature of the glider.
 
 ### 4.3 Weighted Comparison Matrix
-
 | Evaluation criterion              | Weight | Pixhawk 6C | Matek H743-Wing V3 | Cube Orange+ |
 |-----------------------------------|--------|------------|--------------------|--------------|
 | ArduPilot / PX4 compatibility     | 20%    | 5          | 4                  | 5            |
@@ -242,7 +241,7 @@ Compatibility with both ArduPilot and PX4 received the highest weighting so that
 | Hardware ecosystem & support      | 5%     | 5          | 4                  | 5            |
 | Installation size / weight        | 5%     | 3          | 5                  | 2            |
 | Development practicality          | 5%     | 5          | 4                  | 3            |
-| **Weighted total (/5)**           | **100%** | **4.80**   | **4.20**           | **4.55**     |
+| **Weighted total (/5)**           | **100%** | **4.85**   | **4.20**           | **4.60**     |
 
 **Note:** Scores are preliminary qualitative engineering assessments based on the research conducted. They are not measured performance benchmarks. Exact capabilities depend on hardware revision, carrier board (for the Cube) and firmware version.
 
@@ -250,8 +249,8 @@ Compatibility with both ArduPilot and PX4 received the highest weighting so that
 
 | Flight controller       | Weighted score |
 |-------------------------|----------------|
-| Holybro Pixhawk 6C      | 4.80           |
-| CubePilot Cube Orange+  | 4.55           |
+| Holybro Pixhawk 6C      | 4.85           |
+| CubePilot Cube Orange+  | 4.60           |
 | Matek H743-Wing V3      | 4.20           |
 
 The weighted evaluation ranks the Pixhawk 6C highest, followed closely by the Cube Orange+. The Matek H743-Wing V3 scores well on compactness and fixed-wing integration but loses points on sensor redundancy and long-term expandability.
