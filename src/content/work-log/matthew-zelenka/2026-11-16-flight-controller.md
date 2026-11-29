@@ -368,7 +368,7 @@ The following table contains the preliminary evaluation scores for all six candi
 | Ease of development           | 5%     | 4         | 3   | 4    | 4          | 3         | 1      |
 | Research suitability          | 5%     | 4         | 5   | 3    | 2          | 5         | 5      |
 | Ease of extensibility         | 15%    | 5         | 5   | 3    | 2          | 4         | 5      |
-| **Weighted total (/5)**       | **100%** | **4.90**  | **4.90** | **3.55** | **2.45**   | **4.30**  | **2.95** |
+| **Weighted total (/5)**       | **100%** | **4.90**  | **4.90** | **3.55** | **2.60**   | **4.25**  | **3.10** |
 
 **Note:** These scores represent preliminary qualitative engineering assessments based on the research conducted. They are not measured performance benchmarks. Actual capabilities depend on software versions, hardware configurations and implementation. In particular, the custom software scores assume development begins without an existing flight-control framework.
 
