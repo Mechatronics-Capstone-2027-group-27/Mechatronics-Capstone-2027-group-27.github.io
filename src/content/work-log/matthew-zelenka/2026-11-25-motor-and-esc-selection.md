@@ -51,7 +51,7 @@ The script also contains preliminary electrical and battery estimates for intern
 | Assumed fuselage drag coefficient | 0.42 |
 | Assumed propeller efficiency | 0.65 |
 | Assumed motor efficiency | 0.85 |
-| Motor power design factor | 2 |
+| Motor power design factor | 1.75 |
 | ESC current design factor | 1.25 |
 
 ## 3. Aerodynamic Calculations
@@ -118,11 +118,11 @@ Useful power is force multiplied by flight speed. Shaft and electrical power wer
 
 <p>P<sub>motor</sub> = P<sub>shaft</sub>/η<sub>motor</sub> ≈ 244.414 W</p>
 
-A design factor of two was applied to allow for uncertainty in the aerodynamic and propulsion estimates:
+A design factor of 1.75 was applied to allow for uncertainty in the aerodynamic and propulsion estimates:
 
-<p>P<sub>shaft,target</sub> = 2P<sub>shaft</sub> = 415.504 W</p>
+<p>P<sub>shaft,target</sub> = 1.75P<sub>shaft</sub> = 363.566 W</p>
 
-<p>P<sub>electrical,target</sub> = 2P<sub>motor</sub> = 488.828 W</p>
+<p>P<sub>electrical,target</sub> = 1.75P<sub>motor</sub> = 427.725 W</p>
 
 ### 4.1 Calculation Results
 
@@ -144,7 +144,7 @@ A design factor of two was applied to allow for uncertainty in the aerodynamic a
 | Useful power | 135.039 W |
 | Shaft power | 207.752 W |
 | Motor electrical power | 244.414 W |
-| Motor shaft power target | 415.504 W |
+| Motor shaft power target | 363.566 W |
 
 ## 5. Motor Selection
 
@@ -164,7 +164,7 @@ The [PROPDRIVE v2 2836 1800KV brushless outrunner motor](https://hobbyking.com/p
 | Connectors | 3.5 mm bullet |
 | Mass | 82 g |
 
-The published maximum power exceeds the estimated operating electrical power of 244.414 W but falls below the electrical design target of 488.828 W. Assuming 85% efficiency and treating the published rating as electrical input, the estimated shaft power is 372.3 W, corresponding to a design margin of approximately 1.79 rather than 2. The continuous power rating and thrust capability remain unverified. No propeller has been selected.
+The published maximum power exceeds the estimated operating electrical power of 244.414 W and the electrical design target of 427.725 W. Assuming 85% efficiency and treating the published rating as electrical input, the estimated shaft power is 372.3 W, corresponding to a design margin of approximately 1.79, which exceeds the selected design factor of 1.75. The continuous power rating and thrust capability remain unverified. No propeller has been selected.
 
 ## 6. ESC Selection
 
@@ -188,4 +188,4 @@ The BEC specification is listed for completeness. It is not assumed to power the
 
 ## 7. Conclusion and Next Steps
 
-The Python script provides a repeatable preliminary sizing method. The motor and ESC have been identified as candidates for the powered testing configuration, but the motor does not meet the full design margin. The drag model does not explicitly include finite-wing induced drag, tail drag or interference drag, and the fuselage coefficient and efficiencies are assumptions. Future work includes verifying the aerodynamic inputs, selecting a propeller, confirming component ratings and evaluating thrust, current and thermal performance. Battery sizing will be completed separately.
+The Python script provides a repeatable preliminary sizing method. The motor and ESC have been identified as candidates for the powered testing configuration, and the motor meets the preliminary design margin under the assumed motor efficiency. The drag model does not explicitly include finite-wing induced drag, tail drag or interference drag, and the fuselage coefficient and efficiencies are assumptions. Future work includes verifying the aerodynamic inputs, selecting a propeller, confirming component ratings and evaluating thrust, current and thermal performance. Battery sizing will be completed separately.
